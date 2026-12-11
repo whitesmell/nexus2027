@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 120 120" width="120" height="120" fill="none">
+  <!-- 历象 · Ephemrix Official Brand Mark (A2-2 新月偏蚀 · C1 Favicon) -->
+  <style>
+    .ephemrix-crescent { fill: #0F1E36; }
+    @media (prefers-color-scheme: dark) {
+      .ephemrix-crescent { fill: #F1F5F9; }
+    }
+  </style>
+  <path class="ephemrix-crescent" fill-rule="evenodd" clip-rule="evenodd" d="M 60 15 A 45 45 0 1 0 60 105 A 45 45 0 1 0 60 15 Z M 69 24 A 29 29 0 1 1 69 82 A 29 29 0 1 1 69 24 Z" fill="#0F1E36"/>
+  <circle cx="77" cy="44" r="8.5" fill="#D14930"/>
+</svg>
