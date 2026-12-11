@@ -1,1 +1,6 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 120 120" width="120" height="120" fill="none" aria-hidden="true" data-brand-mark="ephemrix"><path fill-rule="evenodd" clip-rule="evenodd" d="M 60 15 A 45 45 0 1 0 60 105 A 45 45 0 1 0 60 15 Z M 69 24 A 29 29 0 1 1 69 82 A 29 29 0 1 1 69 24 Z" fill="#F8FAFC"></path><circle cx="77" cy="44" r="8.5" fill="#FF5B3B"></circle></svg>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 120 120" width="120" height="120" fill="none" role="img" aria-labelledby="title">
+  <title id="title">历象 Ephemrix</title>
+  <rect width="120" height="120" rx="26" fill="#0F1E36"/>
+  <path fill-rule="evenodd" clip-rule="evenodd" d="M 60 15 A 45 45 0 1 0 60 105 A 45 45 0 1 0 60 15 Z M 69 24 A 29 29 0 1 1 69 82 A 29 29 0 1 1 69 24 Z" fill="#F8FAFC"/>
+  <circle cx="77" cy="44" r="8.5" fill="#FF5B3B"/>
+</svg>
