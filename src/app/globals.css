@@ -1,0 +1,189 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  html {
+    scroll-behavior: smooth;
+  }
+
+  body {
+    @apply bg-[#F7F6F2] text-slate-900 dark:bg-[#04070D] dark:text-slate-100 antialiased selection:bg-gold-500/30 selection:text-gold-300;
+  }
+}
+
+/* Precision obsidian & porcelain surfaces */
+.glass-panel {
+  @apply bg-[#F7F6F2]/90 dark:bg-[#04070D]/90 backdrop-blur-xl border-b border-ivory-200 dark:border-white/[0.08];
+}
+
+.glass-card {
+  @apply relative bg-white/95 dark:bg-[#080C16]/90 backdrop-blur-md border border-ivory-200/90 dark:border-white/[0.08] shadow-[0_1px_2px_rgba(15,23,42,0.04)] dark:shadow-[0_14px_38px_-18px_rgba(0,0,0,0.78)];
+}
+
+.memo-sheet {
+  @apply relative bg-[#FFFDF9] dark:bg-[#0A0F1B] border border-ivory-200 dark:border-white/[0.1] shadow-[0_20px_60px_-24px_rgba(15,23,42,0.16)] dark:shadow-[0_30px_90px_-24px_rgba(0,0,0,0.9)];
+}
+
+/* Specular top light edge for high-precision dark mode depth */
+.dark .hud-specular::before,
+.dark .memo-sheet::before {
+  content: "";
+  position: absolute;
+  top: 0;
+  left: 10%;
+  right: 10%;
+  height: 1px;
+  background: linear-gradient(
+    90deg,
+    transparent 0%,
+    rgba(212, 175, 55, 0.42) 35%,
+    rgba(56, 189, 248, 0.28) 65%,
+    transparent 100%
+  );
+  pointer-events: none;
+  z-index: 1;
+}
+
+/* Subtle architectural coordinate dot backdrop */
+.bg-dot-matrix {
+  background-image: radial-gradient(rgba(15, 23, 42, 0.08) 1px, transparent 1px);
+  background-size: 24px 24px;
+}
+
+.dark .bg-dot-matrix {
+  background-image: radial-gradient(rgba(255, 255, 255, 0.065) 1px, transparent 1px);
+  background-size: 24px 24px;
+}
+
+.gold-gradient-text {
+  background: linear-gradient(135deg, #fbf0c4 0%, #d4af37 52%, #e8b53a 100%);
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+}
+
+.light-gold-text {
+  background: linear-gradient(135deg, #8c6508 0%, #b88719 52%, #7c4d0b 100%);
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+}
+
+.tabular-nums {
+  font-variant-numeric: tabular-nums;
+}
+
+/* Sleek modal entrance */
+@keyframes modalIn {
+  from {
+    opacity: 0;
+    transform: translateY(8px) scale(0.985);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0) scale(1);
+  }
+}
+
+.animate-modal-in {
+  animation: modalIn 180ms cubic-bezier(0.16, 1, 0.3, 1) forwards;
+}
+
+@keyframes panelSwap {
+  from {
+    opacity: 0.45;
+    transform: translateY(4px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+.animate-panel-swap {
+  animation: panelSwap 170ms cubic-bezier(0.16, 1, 0.3, 1) forwards;
+}
+
+/* Custom sleek range slider */
+input[type="range"].compass-slider {
+  -webkit-appearance: none;
+  appearance: none;
+  height: 4px;
+  border-radius: 999px;
+  outline: none;
+}
+
+input[type="range"].compass-slider::-webkit-slider-thumb {
+  -webkit-appearance: none;
+  appearance: none;
+  width: 14px;
+  height: 14px;
+  border-radius: 999px;
+  background: #d4af37;
+  border: 2px solid #04070d;
+  cursor: pointer;
+  box-shadow: 0 0 0 3px rgba(212, 175, 55, 0.24);
+  transition: transform 0.15s ease, box-shadow 0.15s ease;
+}
+
+input[type="range"].compass-slider::-webkit-slider-thumb:hover {
+  transform: scale(1.18);
+  box-shadow: 0 0 0 5px rgba(212, 175, 55, 0.3);
+}
+
+/* Hide scrollbars on horizontal nav rail */
+.no-scrollbar::-webkit-scrollbar {
+  display: none;
+}
+.no-scrollbar {
+  -ms-overflow-style: none;
+  scrollbar-width: none;
+}
+
+/* Custom subtle scrollbars */
+::-webkit-scrollbar {
+  width: 7px;
+  height: 7px;
+}
+
+::-webkit-scrollbar-track {
+  background: transparent;
+}
+
+::-webkit-scrollbar-thumb {
+  background: rgba(148, 163, 184, 0.25);
+  border-radius: 999px;
+}
+
+::-webkit-scrollbar-thumb:hover {
+  background: rgba(212, 175, 55, 0.55);
+}
+
+/* Whitepaper Print / PDF Export Stylesheet */
+@media print {
+  header,
+  footer,
+  .no-print {
+    display: none !important;
+  }
+
+  html,
+  body {
+    background: #ffffff !important;
+    color: #0f172a !important;
+    font-size: 11pt !important;
+  }
+
+  .glass-card,
+  .memo-sheet {
+    background: #ffffff !important;
+    color: #0f172a !important;
+    border: 1px solid #cbd5e1 !important;
+    box-shadow: none !important;
+    break-inside: avoid;
+  }
+
+  section {
+    padding-top: 16pt !important;
+    padding-bottom: 16pt !important;
+  }
+}

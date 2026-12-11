@@ -1,0 +1,15 @@
+node_modules/
+.next/
+out/
+.vercel/
+.wrangler/
+coverage/
+*.tsbuildinfo
+.DS_Store
+.env*
+!.env.example
+.dev.vars*
+reports/
+public/reports/
+*.pem
+*.key
