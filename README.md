@@ -1,11 +1,11 @@
 <p align="center"><img src="public/brand/ephemrix.svg" width="72" alt="历象 Ephemrix"></p>
 <h1 align="center">Nexus2027</h1>
 <p align="center">全球机构年度展望 · 中英双语研究终端<br>历象出品 · By Ephemrix</p>
-<p align="center"><a href="https://nexus2027.ephemrix.com">项目域名</a> · <a href="https://ephemrix.com">历象官网</a> · <a href="https://github.com/whitesmell/nexus2027/issues">反馈问题</a> · <a href="LICENSE">MIT</a></p>
+<p align="center"><a href="https://nexus2027.ephemrix.com">在线体验</a> · <a href="https://ephemrix.com">历象官网</a> · <a href="https://github.com/whitesmell/nexus2027/issues">反馈问题</a> · <a href="LICENSE">MIT</a></p>
 
 Nexus2027 将 18 份全球机构 2027 年度展望整理为可交互的研究界面，覆盖宏观驱动、AI 周期、中国市场、机构立场、配置策略、情景压测与研究简报。基于 Next.js、React、TypeScript、Tailwind CSS、Recharts 和 Framer Motion，纯静态运行，无需数据库或 API 密钥。
 
-上述域名为拟部署地址，是否已上线以实际部署结果为准。本项目的数据和摘要沿用源项目，尚未逐项独立核验；这不是实时行情服务。
+站点已通过 Cloudflare Pages 免费资源部署，推送 `main` 分支后自动构建发布。本项目的数据和摘要沿用源项目，尚未逐项独立核验；这不是实时行情服务。
 
 ## 功能
 
@@ -54,7 +54,7 @@ public/_headers    Cloudflare 响应头
 docs/sources.json  源项目的来源目录（保留原记录，未重新验证）
 ```
 
-新增或更正研究内容时，请提供机构原文 URL、发布日期与更正依据，同时检查中英文表述、图表和导出结果。`docs/sources.json` 中的来源元数据继承自源项目，历史下载状态不代表当前链接可用性。不应将第三方 PDF、抓取网页、提取全文、本机绝对路径、密钥或用户数据提交到仓库。
+新增或更正研究内容时，请提供机构原文 URL、发布日期与更正依据，同时检查中英文表述、图表和导出结果。`docs/sources.json` 中的来源元数据继承自源项目，未重新确认当前链接可用性。不应将第三方 PDF、抓取网页、提取全文、本机绝对路径、密钥或用户数据提交到仓库。
 
 ## 免责声明与版权
 

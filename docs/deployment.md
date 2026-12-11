@@ -10,7 +10,16 @@
 
 查阅于 2026-12-11：免费版每月 500 次构建、同时 1 次构建、每站最多 20,000 个文件、单文件最大 25 MiB、每项目最多 100 个自定义域名。额度以后可能调整，以官方页面为准。本项目不使用 Functions。
 
-## 推荐：连接 GitHub 自动部署
+## 当前部署
+
+- 正式站点：https://nexus2027.ephemrix.com
+- Pages 地址：https://nexus2027-7oo.pages.dev
+- 项目：`nexus2027`，生产分支：`main`，Node.js：`22`。
+- 已启用 GitHub 自动部署，Cloudflare 已确认自定义域名活动、SSL 已启用。
+- DNS：`CNAME nexus2027 → nexus2027-7oo.pages.dev`。
+- 初次上线：2026-12-11；本地与 GitHub CI 的类型检查、静态构建均通过。
+
+## 重新部署：连接 GitHub 自动部署
 
 1. 将项目发布至 `https://github.com/whitesmell/nexus2027`。
 2. Cloudflare 控制台 → Workers & Pages → 创建应用 → Pages → 导入 Git 仓库。
